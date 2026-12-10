@@ -6,4 +6,7 @@
 <resources>
     <!-- Whether the device supports Smart Pixels -->
     <bool name="config_supportSmartPixels">false</bool>
+
+    <!-- CPU temperature: the thermal zones report millidegrees Celsius -->
+    <integer name="config_sysCPUTempMultiplier">1000</integer>
 </resources>

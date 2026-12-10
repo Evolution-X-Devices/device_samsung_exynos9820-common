@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 Evolution X
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- The CPU temperature divider: the thermal zones report millidegrees Celsius -->
+    <integer name="config_cpuTempDivider" translatable="false">1000</integer>
+</resources>
